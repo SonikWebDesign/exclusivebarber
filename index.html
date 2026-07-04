@@ -78,9 +78,9 @@
       <h3>The Exclusive Standard</h3>
       <p>No rushed cuts. No shortcuts. Just precision grooming tailored to you, in a space designed for comfort.</p>
       <div class="hours">
-        <div><span>Mon – Fri</span><span>9:00 – 19:00</span></div>
+        <div><span>Mon – Fri</span><span>10:00 – 18:30</span></div>
         <div><span>Saturday</span><span>9:00 – 18:00</span></div>
-        <div><span>Sunday</span><span>By appointment</span></div>
+        <div><span>Sunday</span><span>11:00 – 16:00</span></div>
       </div>
     </div>
   </div>
@@ -112,7 +112,7 @@
       <div class="svc-group-head"><span class="ico">🧔</span><h3>Beard Services</h3><span class="line"></span></div>
       <div class="svc-grid">
         <div class="svc"><div class="info"><h4>Beard Trim</h4><p>Professional beard shaping and maintenance.</p></div><div class="price">$20</div></div>
-        <div class="svc"><div class="info"><h4>Hot Towel Beard Service</h4><p>Relaxing hot towel treatment with beard detailing.</p></div><div class="price">$10</div></div>
+        <div class="svc"><div class="info"><h4>Beard Trim with Hot Towel</h4><p>Beard trim finished with a relaxing hot towel treatment.</p></div><div class="price">$10</div></div>
         <div class="svc"><div class="info"><h4>Shave</h4><p>Clean shave with professional finishing.</p></div><div class="price">$10</div></div>
       </div>
     </div>
@@ -139,8 +139,30 @@
       <p>A sleek, modern studio with hexagon lighting and a premium finish — built for the perfect cut.</p>
     </div>
     <div class="gallery-grid">
-      <figure><img src="barbershop-interior.jpg" alt="Exclusive Barbershop interior"></figure>
-      <figure><img src="barbershop-cut.jpg" alt="Fresh fade at Exclusive Barbershop"></figure>
+      <button class="gitem" type="button" data-full="barbershop-interior.jpg" data-cap="Inside the studio — hexagon LED lighting &amp; premium finish" aria-label="Open larger image: studio interior">
+        <img src="barbershop-interior.jpg" alt="Exclusive Barbershop interior" loading="lazy">
+        <span class="zoom"><svg class="svg-i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+      </button>
+      <button class="gitem" type="button" data-full="gallery-braids.jpg" data-cap="Cornrow braids &amp; sharp skin fade with beard detailing" aria-label="Open larger image: braids and fade">
+        <img src="gallery-braids.jpg" alt="Cornrow braids with skin fade and beard" loading="lazy">
+        <span class="zoom"><svg class="svg-i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+      </button>
+      <button class="gitem" type="button" data-full="gallery-curly.jpg" data-cap="Curly mullet with low fade &amp; full beard shape-up" aria-label="Open larger image: curly mullet">
+        <img src="gallery-curly.jpg" alt="Curly mullet with low fade and beard" loading="lazy">
+        <span class="zoom"><svg class="svg-i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+      </button>
+      <button class="gitem" type="button" data-full="gallery-textured.jpg" data-cap="Textured crop with clean mid fade &amp; lineup" aria-label="Open larger image: textured crop">
+        <img src="gallery-textured.jpg" alt="Textured crop with mid fade" loading="lazy">
+        <span class="zoom"><svg class="svg-i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+      </button>
+      <button class="gitem" type="button" data-full="gallery-mullet.jpg" data-cap="Spiky textured mullet with burst fade" aria-label="Open larger image: textured mullet">
+        <img src="gallery-mullet.jpg" alt="Spiky textured mullet with burst fade" loading="lazy">
+        <span class="zoom"><svg class="svg-i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+      </button>
+      <button class="gitem" type="button" data-full="barbershop-cut.jpg" data-cap="Fresh fade &amp; beard — crafted at Exclusive" aria-label="Open larger image: fresh fade">
+        <img src="barbershop-cut.jpg" alt="Fresh fade at Exclusive Barbershop" loading="lazy">
+        <span class="zoom"><svg class="svg-i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+      </button>
     </div>
   </div>
 </section>
@@ -216,6 +238,24 @@
     </div>
   </div>
 </footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-close" id="lbClose" aria-label="Close">
+    <svg class="svg-i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">
+    <svg class="svg-i" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <figure class="lb-stage">
+    <img class="lb-img" id="lbImg" src="" alt="">
+    <figcaption class="lb-cap" id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">
+    <svg class="svg-i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+  </button>
+  <div class="lb-count" id="lbCount"></div>
+</div>
 
 <a class="sonik-tab" href="https://sonikwebdesign.com" target="_blank" rel="noopener" aria-label="Website by Sonik Web Design">
   <span class="ic"><img src="sonik-logo.png" alt="Sonik Web Design"></span>
